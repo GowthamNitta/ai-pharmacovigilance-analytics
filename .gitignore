@@ -7,3 +7,4 @@ outputs/
 *.csv
 *.xlsx
 *.xls
+.streamlit/secrets.toml
